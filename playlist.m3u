@@ -1,0 +1,190 @@
+#EXTM3U url-tvg="https://xmltvfr.fr/xmltv/xmltv_fr.xml.gz"
+
+# GENERALISTE
+
+#EXTINF:-1 tvg-id="TF1.fr" tvg-chno="1" tvg-name="TF1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-fr.png" group-title="GENERALISTE" tvg-language="French",TF1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="France2.fr" tvg-chno="2" tvg-name="France 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png" group-title="GENERALISTE" tvg-language="French",France 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="France3.fr" tvg-chno="3" tvg-name="France 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-3-fr.png" group-title="GENERALISTE" tvg-language="French",France 3
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="France4.fr" tvg-chno="4" tvg-name="France 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-4-fr.png" group-title="GENERALISTE" tvg-language="French",France 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="M6.fr" tvg-chno="6" tvg-name="M6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/m6-fr.png" group-title="GENERALISTE" tvg-language="French",M6
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Arte.fr" tvg-chno="7" tvg-name="arte" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/07/Logo_Arte_%282011%29.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="GENERALISTE" tvg-language="French",arte
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="W9.fr" tvg-chno="9" tvg-name="W9" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/w9-fr.png" group-title="GENERALISTE" tvg-language="French",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TMC.fr" tvg-chno="10" tvg-name="TMC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tmc-fr.png" group-title="GENERALISTE" tvg-language="French",TMC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NT1.fr" tvg-chno="11" tvg-name="TFX" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tfx-fr.png" group-title="GENERALISTE" tvg-language="French",TFX
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="T18.fr" tvg-chno="18" tvg-name="T18" tvg-logo="https://commons.wikimedia.org/w/thumb.php?f=Logo_de_la_chaine_T18.svg&w=500" group-title="GENERALISTE" tvg-language="French",T18
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NOVO19.fr" tvg-chno="19" tvg-name="NOVO19" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/novo19-fr.png" group-title="GENERALISTE" tvg-language="French",NOVO19
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
+
+# DIVERTISSEMENT
+
+#EXTINF:-1 tvg-id="6ter.fr" tvg-chno="22" tvg-name="6ter" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/6ter-fr.png" group-title="DIVERTISSEMENT" tvg-language="French",6ter
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Numero23.fr" tvg-chno="23" tvg-name="RMC Story" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-story-fr.png" group-title="DIVERTISSEMENT" tvg-language="French",RMC Story
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Cherie25.fr" tvg-chno="25" tvg-name="RMC Life" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-life-fr.png" group-title="DIVERTISSEMENT" tvg-language="French",RMC Life
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AB1.fr" tvg-name="AB1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/ab1-fr.png" group-title="DIVERTISSEMENT" tvg-language="French",AB1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Teva.fr" tvg-name="Teva" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/T%C3%A9va_logo_2021.svg?width=512" group-title="DIVERTISSEMENT" tvg-language="French",Teva
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-name="Paris Première" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/paris-premiere-fr.png" group-title="DIVERTISSEMENT" tvg-language="French",Paris Première
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+
+# INFO
+
+#EXTINF:-1 tvg-id="LaChaineParlementaire.fr" tvg-chno="8" tvg-name="LCP" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/6a/Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg/500px-Logo_LCP-AN_-_Public_S%C3%A9nat_%282019%29.svg.png" tvg-language="French",LCP
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CNews.fr" tvg-chno="14" tvg-name="CNews" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Canal_News_logo.png" group-title="INFO" tvg-language="French",CNews
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LCI.fr" tvg-chno="15" tvg-name="LCI" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/lci-fr.png" group-title="INFO" tvg-language="French",LCI
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FranceInfo.fr" tvg-chno="16" tvg-name="Franceinfo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/franceinfo-fr.png" group-title="INFO" tvg-language="French",Franceinfo
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-name="BFM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/8/87/BFMTV_2025.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="INFO" tvg-language="French",BFM TV
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BFM2.fr" tvg-name="BFM 2" tvg-logo="https://static.s-sfr.fr/amac/BOL/Photos/image_bfm2.png" group-title="INFO" tvg-language="French",BFM 2
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
+
+#EXTINF:-1 tvg-id="BFMBusiness.fr" tvg-name="BFM Business" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/3/38/BFM_Business_2026.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="INFO" tvg-language="French",BFM Business
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
+
+# CINEMA
+
+#EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-chno="20" tvg-name="TF1 Series Films" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tf1-series-films-fr.png" group-title="CINEMA" tvg-language="French",TF1 Series Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Action.fr" tvg-name="Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/action-fr.png" group-title="CINEMA" tvg-language="French",Action
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+
+# SERIES
+
+#EXTINF:-1 tvg-id="TvBreizh.fr" tvg-name="TV Breizh" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tv-breizh-fr.png" group-title="SERIES" tvg-language="French",TV Breizh
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Syfy.fr" tvg-name="SciFi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/SYFY_Logo_2020.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="SERIES" tvg-language="French",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="serieclub.fr" tvg-name="Serie Club" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/serie-club-fr.png" group-title="SERIES" tvg-language="French",Serie Club
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
+
+# DECOUVERTE
+
+#EXTINF:-1 tvg-id="France5.fr" tvg-chno="5" tvg-name="France 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png" group-title="DECOUVERTE" tvg-language="French",France 5
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-chno="24" tvg-name="RMC Decouverte" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png" group-title="DECOUVERTE" tvg-language="French",RMC Decouverte
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Animaux.fr" tvg-name="Animaux" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/animaux-fr.png" group-title="DECOUVERTE" tvg-language="French",Animaux
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChasseEtPeche.fr" tvg-name="Chasse & Peche" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/chasse-et-peche-fr.png" group-title="DECOUVERTE" tvg-language="French",Chasse & Peche
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CrimeDistrict.fr" tvg-name="Crime District" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/crime-district-fr.png" group-title="DECOUVERTE" tvg-language="French",Crime District
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Histoire.fr" tvg-name="Histoire TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/histoire-tv-fr.png" group-title="DECOUVERTE" tvg-language="French",Histoire TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ScienceEtVieTV.fr" tvg-name="Science & Vie TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ab/SVTV_LOGO.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="DECOUVERTE" tvg-language="French",Science & Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TouteHistoire.fr" tvg-name="Toute l'Histoire" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/1280px-Toute_l%27Histoire_%282013%29.svg.png" group-title="DECOUVERTE" tvg-language="French",Toute l'Histoire
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UshuaiaTV.fr" tvg-name="Ushuaia TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/ushuaia-tv-fr.png" group-title="DECOUVERTE" tvg-language="French",Ushuaia TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+
+# SPORT
+
+#EXTINF:-1 tvg-id="LEquipe21.fr" tvg-chno="21" tvg-name="L'Equipe" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/L%27Equipe_logo.png" group-title="SPORT" tvg-language="French",L'Equipe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ABMoteurs.fr" tvg-name="Automoto la chaine" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/3/34/Automoto_La_cha%C3%AEne_%282018%29.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="SPORT" tvg-language="French",Automoto la chaine
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport1.fr" tvg-name="Eurosport 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/eurosport-1-fr.png" group-title="SPORT" tvg-language="French",Eurosport 1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport2.fr" tvg-name="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/eurosport-2-fr.png" group-title="SPORT" tvg-language="French",Eurosport 2
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+
+# JEUNESSE
+
+#EXTINF:-1 tvg-id="Gulli.fr" tvg-chno="12" tvg-name="Gulli" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Gulli_logo_2023.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="JEUNESSE" tvg-language="French",Gulli
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Caillou" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Caillou_logo.png" group-title="JEUNESSE" tvg-language="French",Caillou
+https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+
+#EXTINF:-1 tvg-id="Mangas.fr" tvg-name="Mangas" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/9/96/Logo-mangaschaine2022.png" group-title="JEUNESSE" tvg-language="French",Mangas
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.fr" tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Nickelodeon_2023_logo.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="JEUNESSE" tvg-language="French",Nickelodeon
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NickelodeonJunior.fr" tvg-name="Nickelodeon Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/Nickelodeon_Junior_2024.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="JEUNESSE" tvg-language="French",Nickelodeon Junior
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Nicktoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Nicktoons_2023_Outlined_Logo.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="JEUNESSE" tvg-language="French",Nicktoons
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
+
+# MUSIQUE
+
+#EXTINF:-1 tvg-id="CStar.fr" tvg-chno="17" tvg-name="C Star" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cstar-logo.jpg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="MUSIQUE" tvg-language="French",C Star
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/3/3b/M6_Music_2018.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original" group-title="MUSIQUE" tvg-language="French",M6 Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Melody.fr" tvg-name="Melody" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Melody_logo_2013.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="MUSIQUE" tvg-language="French",Melody
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTV.fr" tvg-name="MTV" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/MTV_Logo.png" group-title="MUSIQUE" tvg-language="French",MTV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NRJHits.fr" tvg-name="NRJ Hits" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/nrj-hits-fr.png" group-title="MUSIQUE" tvg-language="French",NRJ Hits
+https://test.946985.filegear-sg.me/proxy/a23981548880f405
+
+#EXTINF:-1 tvg-id="TraceLatina.fr" tvg-name="Trace Latina" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/TRACE_Latina_Logo.png" group-title="MUSIQUE" tvg-language="French",Trace Latina
+https://mumbai-edge.smartplaytv.in/TraceLatina/index.m3u8
+
+#EXTINF:-1 tvg-id="6823648580b2665220d9e69a" tvg-name="Cine 666 by Pluto TV" tvg-logo="https://images.pluto.tv/channels/6823648580b2665220d9e69a/colorLogoPNG-1757404141.png" group-title="Movies" tvg-language="French",Cine 666 by Pluto TV
+https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
+
+#EXTINF:-1 tvg-id="5f8ed1ff5c39700007e2204a" tvg-name="Cine Action by Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f8ed1ff5c39700007e2204a/colorLogoPNG_1752228138963.png" group-title="Movies" tvg-language="French",Cine Action by Pluto TV
+https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
+
+#EXTINF:-1 tvg-id="60afaa535580be0007ac9ee4" tvg-name="Alerte a Malibu" tvg-logo="https://i.imgur.com/hBiB6uk.png" group-title="Series" tvg-language="French",Alerte a Malibu
+https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8

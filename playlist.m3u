@@ -188,3 +188,26 @@ https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
 
 #EXTINF:-1 tvg-id="60afaa535580be0007ac9ee4" tvg-name="Alerte a Malibu" tvg-logo="https://i.imgur.com/hBiB6uk.png" group-title="Series" tvg-language="French",Alerte a Malibu
 https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
+
+#EXTINF:-1 tvg-id="Carac1.ch" tvg-name="CARAC 1" tvg-logo="https://picserve.netplus.ch/channels/rougetv.png" group-title="SUISSE" tvg-language="French",Carac 1
+https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Carac2.ch" tvg-name="CARAC 2" tvg-logo="https://picserve.netplus.ch/channels/onetv.png" group-title="SUISSE" tvg-language="French",Carac 2
+https://onefmhd.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Carac3.ch" tvg-name="CARAC 3" tvg-logo="https://picserve.netplus.ch/channels/lfmtv.png" group-title="SUISSE" tvg-language="French",Carac 3
+https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Carac4.ch" tvg-name="CARAC 4" tvg-logo="https://picserve.netplus.ch/channels/tvsuisseplus.png" group-title="SUISSE" tvg-language="French",Carac 4
+https://edge17.vedge.infomaniak.com/livecast/ik:compack_media_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Carac5.ch" tvg-name="CARAC 5" tvg-logo="https://picserve.netplus.ch/channels/teleswizz.png" group-title="SUISSE" tvg-language="French",Carac 5
+https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
+
+#EXTINF:-1 tvg-id="RTS1.ch" tvg-name="RTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/RTS_1_Logo_2023.svg/500px-RTS_1_Logo_2023.svg.png" group-title="SUISSE" tvg-language="French",RTS 1 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://viamotionhsi.netplus.ch/live/eds/rts1hd/browser-HLS8/rts1hd.m3u8
+
+#EXTINF:-1 tvg-id="RTS2.ch" tvg-name="RTS 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/RTS_2_Logo_2023.svg/500px-RTS_2_Logo_2023.svg.png" group-title="SUISSE" tvg-language="French",RTS 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://viamotionhsi.netplus.ch/live/eds/rts2hd/browser-HLS8/rts2hd.m3u8

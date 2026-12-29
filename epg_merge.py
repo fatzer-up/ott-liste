@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 SOURCES = [
     "https://xmltvfr.fr/xmltv/xmltv_fr.xml.gz",
     "https://i.mjh.nz/PlutoTV/fr.xml.gz",
-    "https://www.free-epg.de/api/epg/ch.xml.gz",
+    "https://www.open-epg.com/files/switzerland.xml.gz",
 ]
 
 channels = {}
